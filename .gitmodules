@@ -1,0 +1,3 @@
+[submodule "CTFd/plugins/CTFd-mapper"]
+	path = CTFd/plugins/CTFd-mapper
+	url = git@github.com:CryptAbyss-2026/CTFd-Mapper.git
